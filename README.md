@@ -1,5 +1,6 @@
 # Antigenic_peptidome
 
+Repository for the paper: Predicting the antigenic peptidome (Collesano et al. 2026)
 
 RNAseq data curation in repository:
 
